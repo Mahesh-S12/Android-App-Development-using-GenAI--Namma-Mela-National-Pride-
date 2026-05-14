@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Namma-Mela (ನಮ್ಮ ಮೇಳ)</string>
+    <string name="greeting_title">Tonight\'s Play (ಇಂದಿನ ನಾಟಕ)</string>
+    <string name="tonights_stars">Tonight\'s Stars (ಇಂದಿನ ತಾರೆಯರು)</string>
+    <string name="book_seats">Book Seats (ಸೀಟು ಕಾಯ್ದಿರಿಸಿ)</string>
+    <string name="fan_wall">Fan Wall (ಅಭಿಮಾನಿಗಳ ಗೋಡೆ)</string>
+    <string name="artist_profile">Artist Profile (ಕಲಾವಿದರ ಪರಿಚಯ)</string>
+    <string name="entry_pass">ENTRY PASS (ಪ್ರವೇಶ ಪತ್ರ)</string>
+</resources>

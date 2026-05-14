@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "453815994360",
+    "project_id": "nammamela-673f7",
+    "storage_bucket": "nammamela-673f7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:453815994360:android:4484b8b709f7518992780d",
+        "android_client_info": {
+          "package_name": "com.nammamela"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDJEo9KUZKnNAlMMG72Lz7HaNmtdCv7bak"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
